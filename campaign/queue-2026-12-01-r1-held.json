@@ -1,0 +1,252 @@
+[
+ {
+  "name": "Released",
+  "greet": "Released",
+  "state": "FL",
+  "email": "info@releasedreentry.org",
+  "src": "https://releasedreentry.org/",
+  "line": "Released's reentry navigation in Gainesville, built by people impacted by incarceration to help neighbors find their footing after prison or jail",
+  "type": "NP",
+  "subj": "Released"
+ },
+ {
+  "name": "The Father John Foundation",
+  "greet": "Father John Foundation",
+  "state": "NJ",
+  "email": "info@thefatherjohnfoundation.org",
+  "src": "https://thefatherjohnfoundation.org/apply.html",
+  "line": "the Father John Foundation's grants to churches and nonprofits serving the deaf, the hungry and the homeless across New Jersey",
+  "type": "F",
+  "subj": "The Father John Foundation"
+ },
+ {
+  "name": "Empowerment Zone Reentry Initiative (EZRI)",
+  "greet": "EZRI",
+  "state": "FL",
+  "email": "info@ezreentryinitiative.org",
+  "src": "https://ezreentryinitiative.org/services/",
+  "line": "EZRI's reentry navigation, case management and walk-in services for justice-impacted and unhoused neighbors in Overtown and across Miami-Dade",
+  "type": "NP",
+  "subj": "Empowerment Zone Reentry Initiative"
+ },
+ {
+  "name": "Health Care Foundation of the Oranges",
+  "greet": "Health Care Foundation of the Oranges",
+  "state": "NJ",
+  "email": "info@hcfoinc.org",
+  "src": "https://www.hcfoinc.org/",
+  "line": "the Health Care Foundation of the Oranges' grants to reduce homelessness, combat food insecurity and support mental health in East Orange, Orange, Irvington and western Newark",
+  "type": "F",
+  "subj": "Health Care Foundation of the Oranges"
+ },
+ {
+  "name": "Bridge to Hope Center",
+  "greet": "Bridge to Hope Center",
+  "state": "NY",
+  "email": "CCBridgetoHope@gmail.com",
+  "src": "https://corningbridgetohope.com/",
+  "line": "the Bridge to Hope Center's case management and one-stop partner services for people facing homelessness and recovery in Corning",
+  "type": "NP",
+  "subj": "Bridge to Hope Center"
+ },
+ {
+  "name": "OceanFirst Foundation",
+  "greet": "OceanFirst Foundation",
+  "state": "NJ",
+  "email": "info@oceanfirstfdn.org",
+  "src": "https://www.oceanfirstfdn.org/oceanfirst-foundation-helps-nonprofits-strengthen-families-and-communities/",
+  "line": "the OceanFirst Foundation's support for housing solutions, emergency and transitional shelter, and homelessness prevention in its New Jersey communities",
+  "type": "F",
+  "subj": "OceanFirst Foundation"
+ },
+ {
+  "name": "Family Promise of Greater Rochester",
+  "greet": "Family Promise of Greater Rochester",
+  "state": "NY",
+  "email": "info@fpgroc.org",
+  "src": "https://www.fpgroc.org/shelter",
+  "line": "Family Promise of Greater Rochester's apartment-style family shelter and aftercare case management that helps families secure and keep stable housing",
+  "type": "NP",
+  "subj": "Family Promise of Greater Rochester"
+ },
+ {
+  "name": "Blue Foundry Charitable Foundation",
+  "greet": "Blue Foundry Charitable Foundation",
+  "state": "NJ",
+  "email": "info@bluefoundrycharitablefoundation.org",
+  "src": "https://bluefoundrycharitablefoundation.org/blue-foundry-gives-back/",
+  "line": "the Blue Foundry Charitable Foundation's grants for affordable housing and health and human services in New Jersey, including family homelessness programs",
+  "type": "F",
+  "subj": "Blue Foundry Charitable Foundation"
+ },
+ {
+  "name": "Samaritan Center",
+  "greet": "Samaritan Center",
+  "state": "NY",
+  "email": "casemanagement@samcenter.org",
+  "src": "https://samcenter.org/programs/",
+  "line": "the Samaritan Center's daily meals and one-on-one case management for guests facing housing, benefits and employment challenges in Syracuse",
+  "type": "NP",
+  "subj": "Samaritan Center"
+ },
+ {
+  "name": "Ausherman Family Foundation",
+  "greet": "Ausherman Family Foundation",
+  "state": "MD",
+  "email": "info@ausherman.org",
+  "src": "https://www.aushermanfamilyfoundation.org/grants/",
+  "line": "the Ausherman Family Foundation's health and human services grants for Frederick County nonprofits working on housing, food, employment and crisis intervention",
+  "type": "F",
+  "subj": "Ausherman Family Foundation"
+ },
+ {
+  "name": "Zaban Paradies Center",
+  "greet": "Zaban Paradies Center",
+  "state": "GA",
+  "email": "info@zabanparadiescenter.org",
+  "src": "https://zabanparadiescenter.org/",
+  "line": "the Zaban Paradies Center's shelter for couples, housing navigation and day services for people experiencing homelessness in Atlanta",
+  "type": "NP",
+  "subj": "Zaban Paradies Center"
+ },
+ {
+  "name": "Connelly Foundation",
+  "greet": "Connelly Foundation",
+  "state": "PA",
+  "email": "info@connellyfdn.org",
+  "src": "https://www.connellyfdn.org/areas-of-impact/human-services",
+  "line": "the Connelly Foundation's human services grantmaking for food, emergency shelter and pathways to stability in the Philadelphia region",
+  "type": "F",
+  "subj": "Connelly Foundation"
+ },
+ {
+  "name": "Family Promise of Cobb County",
+  "greet": "Family Promise of Cobb County",
+  "state": "GA",
+  "email": "info@fpcobb.org",
+  "src": "https://www.fpcobb.org/get-help",
+  "line": "Family Promise of Cobb County's shelter, case management and eviction prevention for families with children in Cobb County",
+  "type": "NP",
+  "subj": "Family Promise of Cobb County"
+ },
+ {
+  "name": "Smith Family Foundation (Boston)",
+  "greet": "Smith Family Foundation",
+  "state": "MA",
+  "email": "info@rssff.org",
+  "src": "https://rssff.org/our-giving-areas/",
+  "line": "the Smith Family Foundation's community giving that responds to a wide range of needs and improves quality of life across the Boston area",
+  "type": "F",
+  "subj": "Smith Family Foundation"
+ },
+ {
+  "name": "Crossover Citizen Connections",
+  "greet": "Crossover Citizen Connections",
+  "state": "IL",
+  "email": "info@crossoverconnect.org",
+  "src": "https://crossoverconnect.org/contact",
+  "line": "Crossover Citizen Connections' work connecting returning citizens in the Dixon area with the resources they need for a new start after prison",
+  "type": "NP",
+  "subj": "Crossover Citizen Connections"
+ },
+ {
+  "name": "The Patricia Kind Family Foundation",
+  "greet": "Patricia Kind Family Foundation",
+  "state": "PA",
+  "email": "info@pkindfamilyfoundation.org",
+  "src": "https://www.pkindfamilyfoundation.org/contact",
+  "line": "the Patricia Kind Family Foundation's support for Philadelphia organizations offering practical, caring direct services to people facing economic hardship",
+  "type": "F",
+  "subj": "The Patricia Kind Family Foundation"
+ },
+ {
+  "name": "Our Daily Rest",
+  "greet": "Our Daily Rest",
+  "state": "SC",
+  "email": "Linda.Galloway@ourdailyrest.org",
+  "src": "https://www.ourdailyrest.org/contact",
+  "line": "Our Daily Rest's housing, employment and counseling support for people experiencing homelessness in Oconee County",
+  "type": "NP",
+  "subj": "Our Daily Rest"
+ },
+ {
+  "name": "The Brown Foundation",
+  "greet": "Brown Foundation",
+  "state": "TX",
+  "email": "grants@brownfoundation.org",
+  "src": "https://www.brownfoundation.org/contact",
+  "line": "the Brown Foundation's grantmaking to build, sustain and enhance organizations that make Houston a stronger community",
+  "type": "F",
+  "subj": "The Brown Foundation"
+ },
+ {
+  "name": "Connections of Cumberland County",
+  "greet": "Connections of Cumberland County",
+  "state": "NC",
+  "email": "info@connectionsofcc.org",
+  "src": "https://www.connectionsofcc.org/",
+  "line": "Connections of Cumberland County's work with community partners to help women and children who are homeless or at risk of homelessness in Fayetteville become self-reliant",
+  "type": "NP",
+  "subj": "Connections of Cumberland County"
+ },
+ {
+  "name": "Protective Life Foundation",
+  "greet": "Protective Life Foundation",
+  "state": "AL",
+  "email": "grantrequest@protective.com",
+  "src": "https://www.protective.com/-/media/project/pli/protective/pdfs/about-us/community-involvement/admin-6176144-11-24-submissionguidelines-4-7-25",
+  "line": "the Protective Life Foundation's grants to nonprofits serving metro Birmingham, including human services and homelessness",
+  "type": "F",
+  "subj": "Protective Life Foundation"
+ },
+ {
+  "name": "Hope Center Charleston",
+  "greet": "Hope Center",
+  "state": "SC",
+  "email": "info@hopecentercharleston.org",
+  "src": "https://hopecentercharleston.org/",
+  "line": "the Hope Center's day resource center in downtown Charleston, offering case management, housing resources and benefit enrollment to unhoused neighbors",
+  "type": "NP",
+  "subj": "Hope Center Charleston"
+ },
+ {
+  "name": "Conway Ministry Center",
+  "greet": "Conway Ministry Center",
+  "state": "AR",
+  "email": "info@ministrycenter.org",
+  "src": "https://www.conwayministrycenter.org/",
+  "line": "Conway Ministry Center's shelter, crisis intervention, case management and rapid rehousing for families and individuals in Conway",
+  "type": "NP",
+  "subj": "Conway Ministry Center"
+ },
+ {
+  "name": "Golden Rule ReEntry",
+  "greet": "Golden Rule ReEntry",
+  "state": "OR",
+  "email": "contact@goldenrulereentry.org",
+  "src": "https://www.goldenrulereentry.org/",
+  "line": "Golden Rule ReEntry's trauma-informed drop-in center and services for formerly incarcerated people in Medford",
+  "type": "NP",
+  "subj": "Golden Rule ReEntry"
+ },
+ {
+  "name": "Echadi Community Initiative",
+  "greet": "Echadi Community Initiative",
+  "state": "NV",
+  "email": "info@echadinitiative.org",
+  "src": "https://www.echadinitiative.org/about/",
+  "line": "the Echadi Community Initiative's outreach, housing navigation and homelessness prevention for individuals, families and veterans in Pahrump",
+  "type": "NP",
+  "subj": "Echadi Community Initiative"
+ },
+ {
+  "name": "The Outreach Center",
+  "greet": "Outreach Center",
+  "state": "LA",
+  "email": "info@outreachcenterlafayette.org",
+  "src": "https://outreachcenterlafayette.org/contact",
+  "line": "the Outreach Center's interim housing, street outreach and counseling that help people experiencing homelessness in Lafayette move into permanent housing",
+  "type": "NP",
+  "subj": "The Outreach Center"
+ }
+]
