@@ -1,0 +1,4 @@
+First-touch, nonprofit:  Client+ is more than client management, {org}
+First-touch, foundation: More than client management, for your grantees
+Follow-up, nonprofit:    Following up: Client+ is more than client management, {org}
+Follow-up, foundation:   Following up: more than client management, for your grantees

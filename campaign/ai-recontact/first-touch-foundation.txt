@@ -1,0 +1,17 @@
+Client+ is case and client management for small human-services nonprofits. It was built inside a reentry and crisis-services nonprofit in rural Northern California, and it runs today with client records, case notes, kiosk check-in, and grant tracking. Every staff member signs in with two-factor authentication, row-level security in the database limits each person to the records their role allows, and board members get a login that shows grants and spending with no access to client data. Funders will get their own reporting login in a later release.
+
+Client+ is more than client management. We're rolling AI into the platform on top of that core, so small agencies can scale and run more smoothly without adding staff. Think of AI as software with employees built in: help drafting grant applications, pulling facts out of reports and documents, and finding ways to streamline everyday processes. It's built so client data never goes to an AI service.
+
+Your grantees can try Client+ free for 30 days on a sandbox, no client data needed. Each agency's own staff get logins to a sandbox loaded with realistic sample data, and no real client data goes in during the trial.
+
+On privacy: development uses synthetic data only, and the AI features are designed never to receive client data. We will sign a business associate agreement (BAA) before any real client data goes in, and each organization will run in its own AWS account.
+
+If an agency goes live after its trial, pricing is $10k per organization, with no per-seat fees. Funding a Client+ seat for one of your grantees could be a better use of grant dollars than recurring license fees or a grant-funded data clerk: the agency owns its data and keeps the system after the grant ends.
+
+Would any of your grantees want to try it free for 30 days? I'm glad to send a short note you can pass along to them.
+
+If this isn't a fit, reply 'no thanks' and I won't follow up.
+
+Ryan Vukich
+Client+
+(775) 722-7725
